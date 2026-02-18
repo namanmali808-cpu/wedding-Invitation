@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohan ❤️ Kritika Wedding</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI;
+text-align:center;
+background:linear-gradient(120deg,#ff758c,#ff7eb3,#fad0c4);
+color:#333;
+}
+
+/* HERO */
+.hero{
+padding:80px 20px;
+color:white;
+}
+
+.names{
+font-size:60px;
+font-weight:bold;
+}
+
+/* CARD */
+.card{
+background:white;
+max-width:720px;
+margin:30px auto;
+padding:35px 20px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* PHOTOS */
+.photos img{
+width:190px;
+height:190px;
+object-fit:cover;
+border-radius:50%;
+margin:15px;
+border:7px solid #ff4d88;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* BUTTON */
+button{
+padding:14px 28px;
+font-size:18px;
+border:none;
+background:#ff4d88;
+color:white;
+border-radius:12px;
+cursor:pointer;
+margin:10px;
+}
+
+button:hover{ background:#cc0066; }
+
+footer{
+color:white;
+padding:40px;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<h1>💍 Wedding Invitation 💍</h1>
+<div class="names">Rohan ❤️ Kritika</div>
+<p>आपको हमारे शुभ विवाह समारोह में सादर आमंत्रित किया जाता है</p>
+</div>
+
+<!-- MUSIC BUTTON -->
+<div class="card">
+<h2>🎵 Wedding Music</h2>
+
+<audio id="music">
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="document.getElementById('music').play()">
+▶️ Music Play करें
+</button>
+
+<button onclick="document.getElementById('music').pause()">
+⏸️ Music Stop
+</button>
+
+</div>
+
+<!-- PHOTOS -->
+<div class="card">
+<h2>👰 🤵 Couple</h2>
+
+<div class="photos">
+<img src="groom.jpg">
+<img src="bride.jpg">
+</div>
+
+</div>
+
+<!-- EVENTS -->
+<div class="card">
+<h2>📅 Wedding Functions</h2>
+
+<p><b>4 जनवरी — शादी</b><br>📍 पुष्प वाटिका</p>
+<p><b>5 जनवरी — महिला संगीत</b><br>📍 SM वाटिका</p>
+<p><b>6 जनवरी — रस्म</b><br>📍 पुष्प वाटिका</p>
+<p><b>7 जनवरी — दूल्हा निकलेगा</b><br>📍 SM वाटिका</p>
+
+</div>
+
+<!-- LOCATION -->
+<div class="card">
+<h2>📍 Location</h2>
+
+<a href="https://www.google.com/maps/place/Old+City,+Surajpole,+Nada+Khada,+Udaipur,+Rajasthan+313001/@24.5798754,73.6749063,14z/data=!3m1!4b1!4m6!3m5!1s0x3967e579656fa0ad:0x5adf4498c60ddc4e!8m2!3d24.5798382!4d73.695506!16s%2Fg%2F11bxff6pvd?entry=ttu&g_ep=EgoyMDI2MDIxMS4wIKXMDSoASAFQAw%3D%3D"
+target="_blank">
+
+<button>📍 Google Map खोलें</button>
+
+</a>
+
+</div>
+
+<footer>
+✨ Rohan & Kritika Wedding ✨
+</footer>
+
+</body>
+</html>
